@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ANALYTICS
+    schema: RAW
+    tables:
+      - name: employees
+      - name: departments
+      - name: attendance
